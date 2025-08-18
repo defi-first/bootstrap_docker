@@ -1,0 +1,8 @@
+services:
+  serve:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    ports:
+      - 8888:7777
+    
